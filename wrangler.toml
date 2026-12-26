@@ -1,0 +1,18 @@
+name = "songyuze-download"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+
+[[d1_databases]]
+binding = "DB_USERS"
+database_name = "nebula_users"
+database_id = "077b3b30-db4e-4b60-b949-da0ecfa4781b"
+
+[[d1_databases]]
+binding = "DB_LINKS"
+database_name = "nebula_links"
+database_id = "5d2d2343-6659-42a2-954a-b25170cdf692"
+
+[vars]
+TOKEN_SECRET = "asdfghjkl"
+ADMIN_EMAIL = "songyuzessss@163.com"
+ALLOWED_ORIGIN = "*"
